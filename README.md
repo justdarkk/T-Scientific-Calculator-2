@@ -1,4 +1,5 @@
 T-SCIENTIFIC CALCULATOR
+
 A sleek calculator app for Android built with Kotlin. Features a dark UI with smooth switching between basic and scientific modes.
 
 Features:
