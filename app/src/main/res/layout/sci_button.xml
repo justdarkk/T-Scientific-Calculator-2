@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="52dp"
+    android:layout_columnWeight="1"
+    android:layout_rowWeight="1"
+    android:text="fn"
+    android:textColor="#FFFFFF"
+    android:textSize="13sp"
+    android:backgroundTint="#2C2C2E"
+    android:layout_margin="3dp" />
